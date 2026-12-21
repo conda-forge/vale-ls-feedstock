@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   version: "0.6.0"
-  grep: ${{ 'grep -iE ' if unix else 'findstr /r /c:' }}
+  grep: "${{ 'grep -iE ' if unix else 'findstr /r /c:' }}"
 
 package:
   name: vale-ls
