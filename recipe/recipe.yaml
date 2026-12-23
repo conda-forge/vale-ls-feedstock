@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.6.0"
+  version: "0.6.2"
   grep: "${{ 'grep -iE ' if unix else 'findstr /r /c:' }}"
 
 package:
@@ -11,10 +11,10 @@ package:
 
 source:
   url: https://github.com/errata-ai/vale-ls/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 0645f643ba6d1c5b5d641a100a0d7135661fada60a630f38032812959806f4e5
+  sha256: 6bbc5fb2628106eaad6fa4930698ac349341333559ef960317c46f2fbec70bc6
 
 build:
-  number: 1
+  number: 0
   script:
     env:
       CARGO_PROFILE_RELEASE_LTO: fat
